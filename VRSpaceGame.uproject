@@ -10,7 +10,7 @@
 		},
 		{
 			"Name": "OpenXREyeTracker",
-			"Enabled": true
+			"Enabled": false
 		},
 		{
 			"Name": "OpenXRHandTracking",
@@ -18,7 +18,7 @@
 		},
 		{
 			"Name": "PICOController",
-			"Enabled": true,
+			"Enabled": false,
 			"SupportedTargetPlatforms": [
 				"Win64",
 				"Linux",
